@@ -1,0 +1,11 @@
+{
+  "name": "mobx-core",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "tsx main.ts"
+  },
+  "devDependencies": {
+    "tsx": "^4.20.5"
+  }
+}
